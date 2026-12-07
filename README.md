@@ -88,16 +88,16 @@ modeli zajęło 2 053 900 cykli zegara.
 ## Testy modeli na zbiorze testowym MNIST
 
 <figure data-latex-placement="H">
-<img src="keras_float_test.png" style="width:90.0%" />
+<img src="images/keras_float_test.png" style="width:90.0%" />
 <figcaption>Wyniki dla modelu Keras (float)</figcaption>
 </figure>
 
 <figure data-latex-placement="H">
 <div class="minipage">
-<img src="keras_int8_test.png" style="width:90.0%" />
+<img src="images/keras_int8_test.png" style="width:90.0%" />
 </div>
 <div class="minipage">
-<img src="keras_int_4_test.png" style="width:90.0%" />
+<img src="images/keras_int_4_test.png" style="width:90.0%" />
 </div>
 <figcaption>Wyniki dla modelu Keras skwantowanego do int_4</figcaption>
 </figure>
